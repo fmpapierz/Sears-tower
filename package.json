@@ -1,0 +1,7 @@
+{
+  "name": "sears-tower",
+  "private": true,
+  "description": "Sears Tower from the Robot Race track model, with its dimensions and a ruler",
+  "scripts": { "build": "python3 build.py" },
+  "devDependencies": { "esbuild": "^0.24.0", "three": "0.160.0" }
+}

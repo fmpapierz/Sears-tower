@@ -1,0 +1,15 @@
+{
+ "name": "Sears Tower \u2013 model dimensions",
+ "short_name": "Sears Tower",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#eef1f5",
+ "theme_color": "#eef1f5",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
