@@ -5,6 +5,11 @@ Made for iPad first; works on phones and computers.
 
 Open `index.html` (one file, works offline) or the GitHub Pages site.
 
+- **Tap a part** (the start): tap the base, any tube or the antennas to see only that part's sizes.
+  The **Sizes** button switches to all the sets that are on in the menu (labels move apart so they don't cover each other).
+- **Remembers everything**: view, camera, units, selected part, hidden dimensions, ruler measurements, open menu.
+- **Updates itself**: `version.json` holds the build id; the page checks it on open, when you come back to it,
+  and every 2 minutes, and reloads when GitHub has a newer version.
 - **Dimensions menu**: units (mm, cm, inches, ft + in), dimension sets (base, height to each step,
   top of each step, step to step, antennas, tower plan), and every single dimension.
 - **Tap a dimension label** on the tower to hide it; tap its faded label to bring it back.
